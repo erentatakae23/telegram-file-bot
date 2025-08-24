@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+pillow==10.0.0
+PyPDF2==3.0.1
+reportlab==4.0.4
+pymupdf==1.22.5
+python-dotenv==1.0.0

@@ -1,0 +1,21 @@
+# فایل‌های محیطی
+.env
+*.env
+
+# فایل‌های موقت
+temp_files/
+*.log
+
+# فایل‌های سیستم
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db
+
+# فایل‌های IDE
+.vscode/
+.idea/
+*.swp
+*.swo
